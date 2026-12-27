@@ -31,7 +31,7 @@ export const fr = {
         label: 'Code',
         title: 'Développeur web',
         text: 'Sites vitrines et applications web : React, TypeScript, Tailwind, Laravel. Multilingue, accessible, testé.',
-        bullets: ['4 démos multilingues pour Innovatechs (2026)', 'Formation LionsGeek (2023 – 2024)', 'React · TypeScript · Laravel'],
+        bullets: ['Plateforme de gestion pour 2M TV (2024 – 2025)', '4 démos multilingues pour Innovatechs (2026)', 'Formation LionsGeek (2023 – 2024)', 'React · TypeScript · Laravel'],
         cta: 'Voir le profil développeur',
       },
       meca: {
@@ -62,6 +62,8 @@ export const fr = {
     ctaProjects: 'Voir les projets',
     ctaCv: 'CV développeur (PDF)',
     stackTitle: 'Stack',
+    experienceEyebrow: 'Expérience professionnelle',
+    experienceNote: 'Outil interne : le code et les données ne sont pas publics.',
     showcaseEyebrow: 'Projets récents',
     showcaseTitle: 'La série « Rif » : 4 sites, 4 secteurs, 4 designs',
     showcaseText:

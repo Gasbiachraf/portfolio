@@ -1,5 +1,5 @@
 import { ArrowDown, ArrowUpRight, Check, Download, Info } from 'lucide-react'
-import { CONTACT, DEV_STACK, EARLIER_PROJECTS, SHOWCASES, SHOWCASE_STACK, TIMELINE } from '../data/profile'
+import { CONTACT, DEV_STACK, EARLIER_PROJECTS, SHOWCASES, SHOWCASE_STACK, TIMELINE, TV2M } from '../data/profile'
 import { useI18n, useTitle } from '../i18n'
 import { Contact } from '../components/Contact'
 import { Timeline } from '../components/Timeline'
@@ -55,6 +55,48 @@ export function Dev() {
             </Reveal>
           ))}
         </div>
+      </section>
+
+      <section id="experience" className="container-x pb-20" aria-labelledby="experience-title">
+        <p className="label text-mint">{d.experienceEyebrow}</p>
+        <h2 id="experience-title" className="display mt-3 text-5xl sm:text-6xl">
+          {TV2M.company}
+        </h2>
+        <Reveal className="card-ink mt-8 grid gap-8 p-6 sm:p-8 lg:grid-cols-[1fr_1.4fr]">
+          <div>
+            <h3 className="text-xl font-semibold">{l(TV2M.role)}</h3>
+            <dl className="mt-4 space-y-3">
+              {TV2M.contracts.map((c) => (
+                <div key={c.type.fr} className="border-s-2 border-mint/50 ps-3">
+                  <dt className="font-medium">{l(c.type)}</dt>
+                  <dd className="font-mono text-sm text-mist">{l(c.period)}</dd>
+                </div>
+              ))}
+            </dl>
+            <ul className="mt-6 flex flex-wrap gap-1.5" aria-label="Stack">
+              {TV2M.stack.map((s) => (
+                <li key={s} className="rounded-md bg-ink-3 px-2 py-1 font-mono text-xs text-snow/85">
+                  {s}
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <p className="text-[17px] leading-relaxed text-snow/85">{l(TV2M.pitch)}</p>
+            <ul className="mt-5 space-y-2 text-[15px] text-snow/85">
+              {TV2M.points.map((p) => (
+                <li key={p.fr} className="flex gap-2">
+                  <Check className="mt-0.5 size-4 shrink-0 text-mint" aria-hidden="true" />
+                  {l(p)}
+                </li>
+              ))}
+            </ul>
+            <p className="mt-6 flex gap-2 text-sm text-mist">
+              <Info className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
+              {d.experienceNote}
+            </p>
+          </div>
+        </Reveal>
       </section>
 
       <section id="projets" className="container-x pb-20" aria-labelledby="showcase-title">

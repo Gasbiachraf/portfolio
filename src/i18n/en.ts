@@ -33,7 +33,7 @@ export const en: Dict = {
         label: 'Code',
         title: 'Web developer',
         text: 'Showcase sites and web apps: React, TypeScript, Tailwind, Laravel. Multilingual, accessible, tested.',
-        bullets: ['4 multilingual demos for Innovatechs (2026)', 'LionsGeek programme (2023 – 2024)', 'React · TypeScript · Laravel'],
+        bullets: ['Management platform for 2M TV (2024 – 2025)', '4 multilingual demos for Innovatechs (2026)', 'LionsGeek programme (2023 – 2024)', 'React · TypeScript · Laravel'],
         cta: 'See the developer profile',
       },
       meca: {
@@ -64,6 +64,8 @@ export const en: Dict = {
     ctaProjects: 'See projects',
     ctaCv: 'Developer CV (PDF)',
     stackTitle: 'Stack',
+    experienceEyebrow: 'Work experience',
+    experienceNote: 'Internal tool: the code and data are not public.',
     showcaseEyebrow: 'Recent work',
     showcaseTitle: 'The “Rif” series: 4 sites, 4 sectors, 4 designs',
     showcaseText:

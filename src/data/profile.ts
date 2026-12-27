@@ -32,6 +32,26 @@ export const DEV_STACK: { group: Localized; items: string[] }[] = [
   { group: L('Données', 'Data'), items: ['Python', 'Pandas', 'MATLAB'] },
 ]
 
+export const TV2M = {
+  company: '2M TV',
+  role: L('Développeur web — service planning', 'Web developer — planning department'),
+  contracts: [
+    { type: L('Stage', 'Internship'), period: L('août – octobre 2024', 'August – October 2024') },
+    { type: L('CDD', 'Fixed-term contract'), period: L('octobre 2024 – janvier 2025', 'October 2024 – January 2025') },
+  ],
+  pitch: L(
+    'Création d’une plateforme interne de gestion pour le service planning : des émissions aux équipes, au matériel et aux coûts.',
+    'Built an internal management platform for the planning department: from TV programmes to crews, equipment and costs.',
+  ),
+  points: [
+    L('Gestion des émissions et de leurs bons de travail, de la planification à la clôture', 'Management of TV programmes and their work orders, from planning to completion'),
+    L('Affectation du personnel par métier et inventaire du matériel par catégorie', 'Staff assignment by job role and equipment inventory by category'),
+    L('Calcul des volumes horaires et des coûts, avec export PDF', 'Hourly volume and cost calculation, with PDF export'),
+    L('Tableau de bord avec graphiques mensuels et annuels', 'Dashboard with monthly and yearly charts'),
+  ],
+  stack: ['Laravel 11', 'PHP', 'MySQL', 'Blade', 'Tailwind CSS', 'JavaScript', 'ApexCharts', 'DomPDF'],
+}
+
 export interface Showcase {
   id: string
   name: string
@@ -241,6 +261,7 @@ export const TIMELINE: Step[] = [
   { period: '2026', track: 'dev', title: L('Série de démos « Rif » (4 sites)', '“Rif” demo series (4 sites)'), place: L('Innovatechs — agence web, Al Hoceima', 'Innovatechs — web agency, Al Hoceima'), text: L('Sites vitrines multilingues avec parcours de demande et tests.', 'Multilingual showcase sites with request flows and tests.') },
   { period: '2025 – 2026', track: 'meca', title: L('5 communications scientifiques', '5 conference contributions'), place: L('JST-3 · MoSiMMA-2 · IOCM 2025 · CPI 2026 · ICAMSEE 2026', 'JST-3 · MoSiMMA-2 · IOCM 2025 · CPI 2026 · ICAMSEE 2026') },
   { period: '2024 →', track: 'meca', title: L('Doctorat en sciences de l’ingénieur', 'PhD in engineering sciences'), place: L('Laboratoire M2SM, ENSAM Rabat — Université Mohammed V', 'M2SM Lab, ENSAM Rabat — Mohammed V University'), text: L('Flambage et post-flambage des plaques FGM.', 'Buckling and post-buckling of FGM plates.') },
+  { period: '2024 – 2025', track: 'dev', title: L('Développeur web (stage puis CDD)', 'Web developer (internship, then fixed-term contract)'), place: L('2M TV — service planning', '2M TV — planning department'), text: L('Plateforme interne de gestion : émissions, bons de travail, équipes, matériel et coûts.', 'Internal management platform: programmes, work orders, crews, equipment and costs.') },
   { period: '2023 – 2024', track: 'dev', title: L('Formation développement web', 'Web development programme'), place: L('LionsGeek, Casablanca', 'LionsGeek, Casablanca'), text: L('HTML, CSS, JavaScript, PHP, React, Tailwind, Laravel — projets en équipe.', 'HTML, CSS, JavaScript, PHP, React, Tailwind, Laravel — team projects.') },
   { period: '2023', track: 'meca', title: L('Stage PFE — ingénierie structure', 'Final-year internship — structures'), place: L('Royal Air Maroc', 'Royal Air Maroc'), text: L('Aile du B787-8 : UV, composites, CATIA V5, ABAQUS.', 'B787-8 wing: UV, composites, CATIA V5, ABAQUS.') },
   { period: '2021 – 2023', track: 'meca', title: L('Master Mécanique Énergétique', 'Master’s in Mechanical & Energy Engineering'), place: L('Université Hassan II de Casablanca', 'Hassan II University of Casablanca'), text: L('Calcul de structures, simulation et modélisation : Fortran, MATLAB, Code EVE, ABAQUS.', 'Structural analysis, simulation and modelling: Fortran, MATLAB, Code EVE, ABAQUS.') },
