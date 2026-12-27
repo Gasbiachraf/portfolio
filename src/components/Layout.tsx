@@ -141,7 +141,11 @@ function ScrollManager() {
   useEffect(() => {
     if (hash) {
       const el = document.getElementById(hash.slice(1))
-      if (el) return el.scrollIntoView()
+      // Not returned: it is a Promise in recent browsers, and React would call it as a cleanup function.
+      if (el) {
+        el.scrollIntoView()
+        return
+      }
     }
     window.scrollTo({ top: 0, behavior: 'instant' })
   }, [pathname, hash])
