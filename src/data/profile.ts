@@ -133,7 +133,7 @@ export const EARLIER_PROJECTS: Project[] = [
   { name: L('Site de restaurant', 'Restaurant website'), text: L('Carte en ligne et présentation de l’équipe en cuisine.', 'Online menu and kitchen team presentation.'), image: 'old-resto', url: 'https://lionsresto.netlify.app/' },
   { name: L('Boutique de mode', 'Fashion store'), text: L('Vitrine e-commerce de produits tendance.', 'E-commerce showcase of trendy products.'), image: 'old-shopsite', url: 'https://storefash.vercel.app/' },
   { name: L('Cabinet médical', 'Medical practice'), text: L('Site vitrine d’un cabinet : consultations et prise de contact.', 'Practice website: consultations and contact.'), image: 'old-docteur', url: 'https://mediplusag.netlify.app/' },
-  { name: L('Suivi des cryptomonnaies', 'Crypto tracker'), text: L('Cours et tendances en temps réel via une API.', 'Live prices and trends from an API.'), image: 'old-currency', url: 'https://currency-app-weld.vercel.app/' },
+  { name: L('Crypto AG — suivi des cryptomonnaies', 'Crypto AG — crypto tracker'), text: L('Cours en direct, graphiques, favoris et convertisseur. Refait en 2026 en React et TypeScript.', 'Live prices, charts, favourites and a converter. Rebuilt in 2026 with React and TypeScript.'), image: 'crypto-ag', url: 'https://currency-app-weld.vercel.app/' },
 ]
 
 /* ───────────────────────────── Mechanical engineering ───────────────────────────── */
